@@ -1,0 +1,5 @@
+{
+  "name": "Ruleta Histórica Interactiva",
+  "description": "Una aplicación educativa interactiva para clases de historia de secundaria. Los docentes pueden ingresar un tema histórico y la aplicación utiliza la API de Gemini para generar 10 preguntas, mostrándolas en una ruleta animada para gamificar el aprendizaje y la participación en clase.",
+  "requestFramePermissions": []
+}
