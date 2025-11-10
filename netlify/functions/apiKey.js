@@ -1,7 +1,7 @@
 // This function runs on Netlify's servers and has access to environment variables.
 // It securely provides the API key to the client-side code.
 exports.handler = async function() {
-  const apiKey = process.env.API_KEY;
+  const apiKey = import.meta.env.VITE_GEMINI_API_KEY;
 
   if (!apiKey) {
     return {
